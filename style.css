@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-mode {
+  background-color: #222;
+  color: #f9f9f9;
+}
+
+button {
+  margin: 10px 0;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  display: none;
+}
+
+.faq-question {
+  cursor: pointer;
+  color: blue;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
